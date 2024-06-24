@@ -8,9 +8,9 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "史曜睿 / Shi Yaorui"
+title                    : "史曜睿 / Yaorui Shi"
 title_separator          : "-"
-name                     : &name "Shi Yaorui"
+name                     : &name "Yaorui Shi"
 description              : &description "personal description"
 url                      : https://syr-cn.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -22,8 +22,8 @@ repository               : "syr-cn/syr-cn.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Shi Yaorui"
-  bio              : "master student from USTC\nmajor in AI for Science"
+  name             : "Yaorui Shi"
+  bio              : "master student from USTC\nworking on AI for Science"
   location         : "Hefei, China"
   employer         : "USTC"
   email            : "yaoruishi@gmail.com" 
