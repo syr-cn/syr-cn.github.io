@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello, I'm Yaorui Shi, a second-year master student at the University of Science and Technology of China (USTC), under the supervision of Professor [Xiang Wang](https://xiangwang1223.github.io/). My research interests include AI for chemistry, natural language processing, and graph neural networks. Currently, I am focusing on developing large language models for chemistry and biology.
+Hi! I'm Yaorui Shi, a second-year master student at the University of Science and Technology of China (USTC), under the supervision of Professor [Xiang Wang](https://xiangwang1223.github.io/). My research interests include AI for chemistry, natural language processing, and graph neural networks. Currently, I am focusing on developing large language models for chemistry and biology.
 
 <!-- I'm willing to advance my research and plan to pursue a PhD after my graduation in June 2026. -->
 
