@@ -22,17 +22,17 @@ repository               : "syr-cn/syr-cn.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Yaorui Shi"
-  bio              : "master student from USTC, major in AI for Science"
-  location         : "China"
-  employer         : "University of Science and Technology of China"
+  name             : "Shi Yaorui"
+  bio              : "master student from USTC\nmajor in AI for Science"
+  location         : "Hefei, China"
+  employer         : "USTC"
   email            : "yaoruishi@gmail.com" 
 
   # Academic websites
   arxiv            : "https://arxiv.org/search/?query=Shi+Yaorui&searchtype=author&abstracts=show"
   googlescholar    : "https://scholar.google.com/citations?user=EWU3rdIAAAAJ&oi=ao"
 
-  github           : "https://github.com/syr-cn"
+  github           : "syr-cn"
 
   # Social media
   wechat          : "Syr-cn" # Replace this with you Bluesky username
@@ -72,7 +72,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
