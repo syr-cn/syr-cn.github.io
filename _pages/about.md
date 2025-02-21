@@ -17,19 +17,19 @@ Publications
 - **Multimodal Language Modelingfor High-Accuracy Single Cell Transcriptomics Analysis andGeneration.** Under Review of *ACL 2025*.
   <p style="margin-left: 8px;"><b>Yaorui Shi</b>, Jiaqi Yang, Sihang Li, Junfeng Fang, Xiang Wang, Zhiyuan Liu, Yang Zhang</p>
 
-- **Intelligent System for Automated Molecular Patent Infringement Assessment.** Under Review of *Nature Mach Intell*. , [Arxiv](https://arxiv.org/abs/2412.07819)
+- **Intelligent System for Automated Molecular Patent Infringement Assessment.** Under Review of *Nature Mach Intell*. \[[Arxiv](https://arxiv.org/abs/2412.07819)\]
   <p style="margin-left: 8px;"><b>Yaorui Shi</b>, Sihang Li, Taiyan Zhang, Xi Fang, Jiankun Wang, Zhiyuan Liu, Guojiang Zhao, Zhengdan Zhu, Zhifeng Gao, Renxin Zhong, Linfeng Zhang, Guolin Ke, Weinan E, Hengxing Cai, Xiang Wang</p>
 
-- **Scilitllm: How to adapt llms for scientific literature understanding.** *ICLR 2025*. [Arxiv](https://arxiv.org/abs/2408.15545)
+- **Scilitllm: How to adapt llms for scientific literature understanding.** *ICLR 2025*. \[[Arxiv](https://arxiv.org/abs/2408.15545)\]
   <p style="margin-left: 8px;">Sihang Li*, Jin Huang*, Jiaxi Zhuang, <b>Yaorui Shi</b>, Xiaochen Cai, Mingjun Xu, Xiang Wang, Linfeng Zhang, Guolin Ke, Hengxing Cai.</p>
 
-- **ReactXT: Understanding Molecular" Reaction-ship" via Reaction-Contextualized Molecule-Text Pretraining.** *ACL 2024*. [Website](https://syr-cn.github.io/ReactXT/) [Arxiv](https://arxiv.org/abs/2405.14225) [Code](https://github.com/syr-cn/ReactXT) [Demo](https://huggingface.co/spaces/yrshi/ReactXT)
+- **ReactXT: Understanding Molecular" Reaction-ship" via Reaction-Contextualized Molecule-Text Pretraining.** *ACL 2024*. \[[Website](https://syr-cn.github.io/ReactXT/)\] \[[Arxiv](https://arxiv.org/abs/2405.14225)\] \[[Code](https://github.com/syr-cn/ReactXT)\] \[[Demo](https://huggingface.co/spaces/yrshi/ReactXT)\]
   <p style="margin-left: 8px;">Zhiyuan Liu*, <b>Yaorui Shi*</b>, An Zhang, Sihang Li, Enzhi Zhang, Xiang Wang, Kenji Kawaguchi, Tat-Seng Chua.</p>
 
-- **Rethinking Tokenizer and Decoder in Masked Graph Modeling for Molecules.** *NeurIPS 2023*. [Arxiv](https://arxiv.org/abs/2310.14753) [Code](https://github.com/syr-cn/SimSGT)
+- **Rethinking Tokenizer and Decoder in Masked Graph Modeling for Molecules.** *NeurIPS 2023*. \[[Arxiv](https://arxiv.org/abs/2310.14753)\] \[[Code](https://github.com/syr-cn/SimSGT)\]
   <p style="margin-left: 8px;">Zhiyuan Liu, <b>Yaorui Shi</b>, An Zhang, Enzhi Zhang, Kenji Kawaguchi, Xiang Wang, Tat-Seng Chua.</p>
 
-- **ReLM: Leveraging Language Models for Enhanced Chemical Reaction Prediction.** *EMNLP 2023*. [Arxiv](https://arxiv.org/abs/2310.13590v1) [Code](https://github.com/syr-cn/ReLM)
+- **ReLM: Leveraging Language Models for Enhanced Chemical Reaction Prediction.** *EMNLP 2023*. \[[Arxiv](https://arxiv.org/abs/2310.13590v1)\] \[[Code](https://github.com/syr-cn/ReLM)\]
   <p style="margin-left: 168pxpx;"><b>Yaorui Shi</b>, An Zhang, Enzhi Zhang, Zhiyuan Liu, Xiang Wang.</p>
 
 Honors & Awards
