@@ -27,9 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a 3rd year PhD student at the University of Science and Technology of China (USTC), focusing on research in Artificial Intelligence.
+I am a 3rd year PhD student at the University of Science and Technology of China (USTC), under the supervision of Prof. <a href="https://anzhang314.github.io/">An Zhang</a> and <a href="https://xiangwang1223.github.io/">Xiang Wang</a>.
 
 My research interests include large reasoning models, reinforcement learning and agentic memory.
 I am particularly interested in developing innovative AI algorithms and applying them to solve real-world problems.
 
-Before joining USTC, I received my Bachelor's degree in Computer Science from XJTU's Yong Gifted Program (少年班). I am passionate about advancing the field of AI through rigorous research and collaboration with peers worldwide.
+Before joining USTC, I received my Bachelor's degree in Computer Science from XJTU's <a href="https://en.wikipedia.org/wiki/Special_Class_for_the_Gifted_Young" target="_blank">Young Gifted Class</a>  (少年班). I am passionate about advancing the field of AI through rigorous research and collaboration with peers worldwide.
