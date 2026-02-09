@@ -1,57 +1,38 @@
 ---
 ---
 
-% 2025 Publications
+% 2026 Publications
+@article{memocr,
+  title={MemOCR: Layout-Aware Visual Memory for Efficient Long-Horizon Reasoning},
+  author={Shi, Yaorui and Liu, Shugui and Yang, Yu and Mao, Wenyu and Chen, Yuxin and Gu, Qi and Su, Hui and Cai, Xunliang and Wang, Xiang and Zhang, An},
+  journal={arXiv preprint arXiv:2601.21468},
+  year={2026},
+  arxiv        = {2601.21468},
+  selected     = {true},
+  abstract     = {MemOCR is a multimodal memory agent that enhances long-horizon reasoning by adaptively compressing interaction histories into visual layouts, enabling efficient context utilization under tight budget constraints.}
+}
 
-@inproceedings{shi2025lookback,
+@article{longcat-flash-thinking,
+  title={LongCat-Flash-Thinking-2601 Technical Report},
+  author={Team, Meituan LongCat and Gui, Anchun and Li, Bei and Tao, Bingyang and Zhou, Bole and Chen, Borun and Zhang, Chao and Gao, Chen and Zhang, Chen and Han, Chengcheng and others},
+  journal={arXiv preprint arXiv:2601.16725},
+  year={2026},
+  arxiv        = {2601.16725},
+  selected     = {true}
+}
+
+% 2025 Publications
+@inproceedings{rememr1,
   title        = {Look Back to Reason Forward: Revisitable Memory for Long-Context LLM Agents},
   author       = {Shi, Yaorui and Chen, Yuxin and Wang, Siyuan and Li, Sihang and Cai, Hengxing and Gu, Qi and Wang, Xiang and Zhang, An},
+  booktitle    = {International Conference on Learning Representations (ICLR)},
   year         = {2025},
-  eprint       = {2509.23040},
-  archivePrefix= {arXiv},
-  primaryClass = {cs.CL},
   selected     = {true},
   abstract     = {Large language models struggle with long-context question answering when relevant evidence is dispersed across millions of tokens. We propose ReMemR1, which incorporates memory retrieval capabilities into the memory update process, enabling agents to selectively revisit historical memories for non-linear reasoning.},
   arxiv        = {2509.23040}
 }
 
-@inproceedings{li2025scilitllm,
-  title        = {SciLitLLM: How to Adapt LLMs for Scientific Literature Understanding},
-  author       = {Li, Sihang and Huang, Jin and Zhuang, Jiaxi and Shi, Yaorui and Cai, Xiaochen and Xu, Mingjun and Wang, Xiang and Zhang, Linfeng and Ke, Guolin and Cai, Hengxing},
-  booktitle    = {International Conference on Learning Representations (ICLR)},
-  year         = {2025},
-  arxiv        = {2408.15545},
-  selected     = {true},
-  abstract     = {We address challenges in using large language models for scientific document comprehension by proposing a hybrid strategy that integrates continual pre-training with supervised fine-tuning to infuse scientific knowledge while improving task-specific instruction-following abilities.}
-}
-
-@article{liu2025next,
-  title        = {NExT-Mol: 3D Diffusion Meets 1D Language Modeling for 3D Molecule Generation},
-  author       = {Liu, Zhiyuan and Luo, Yanchen and Huang, Han and Zhang, Enzhi and Li, Sihang and Fang, Junfeng and Shi, Yaorui and Wang, Xiang and Kawaguchi, Kenji and Chua, Tat-Seng},
-  booktitle    = {International Conference on Learning Representations (ICLR)},
-  year         = {2025},
-  selected     = {false}
-}
-
-@article{ding2025dual,
-  title        = {Dual Graph Attention Networks for Multi-View Visual Manipulation Relationship Detection and Robotic Grasping},
-  author       = {Ding, Mengyuan and Liu, Yaxin and Shi, Yaorui and Lan, Xuguang and Zheng, Nanning},
-  journal      = {IEEE Transactions on Automation Science and Engineering},
-  volume       = {22},
-  year         = {2025}
-}
-
-@article{shi2025multimodal,
-  title        = {Multimodal Language Modeling for High-Accuracy Single Cell Transcriptomics Analysis and Generation},
-  author       = {Shi, Yaorui and Yang, Jiaqi and Li, Sihang and Fang, Junfeng and Wang, Cheng-Xiang and Liu, Zhiyuan and Zhang, Yang},
-  year         = {2025},
-  eprint       = {2503.09427},
-  archivePrefix= {arXiv},
-  primaryClass = {cs.LG},
-  arxiv        = {2503.09427}
-}
-
-@article{shi2025search,
+@article{autorefine,
   title        = {Search and Refine During Think: Autonomous Retrieval-Augmented Reasoning of LLMs},
   author       = {Shi, Yaorui and Li, Sihang and Wu, Chang and Liu, Zhiyuan and Fang, Junfeng and Cai, Hengxing and Zhang, An and Wang, Xiang},
   year         = {2025},
@@ -62,50 +43,91 @@
   selected     = {true}
 }
 
-@article{zhuang2025reasoning,
+@inproceedings{scilitllm,
+  title        = {SciLitLLM: How to Adapt LLMs for Scientific Literature Understanding},
+  author       = {Li, Sihang and Huang, Jin and Zhuang, Jiaxi and Shi, Yaorui and Cai, Xiaochen and Xu, Mingjun and Wang, Xiang and Zhang, Linfeng and Ke, Guolin and Cai, Hengxing},
+  booktitle    = {International Conference on Learning Representations (ICLR)},
+  year         = {2025},
+  arxiv        = {2408.15545},
+  selected     = {true},
+  abstract     = {We address challenges in using large language models for scientific document comprehension by proposing a hybrid strategy that integrates continual pre-training with supervised fine-tuning to infuse scientific knowledge while improving task-specific instruction-following abilities.}
+}
+
+@article{next-mol,
+  title        = {NExT-Mol: 3D Diffusion Meets 1D Language Modeling for 3D Molecule Generation},
+  author       = {Liu, Zhiyuan and Luo, Yanchen and Huang, Han and Zhang, Enzhi and Li, Sihang and Fang, Junfeng and Shi, Yaorui and Wang, Xiang and Kawaguchi, Kenji and Chua, Tat-Seng},
+  booktitle    = {International Conference on Learning Representations (ICLR)},
+  year         = {2025},
+  selected     = {false}
+}
+
+@article{dual-graph-attention,
+  title        = {Dual Graph Attention Networks for Multi-View Visual Manipulation Relationship Detection and Robotic Grasping},
+  author       = {Ding, Mengyuan and Liu, Yaxin and Shi, Yaorui and Lan, Xuguang and Zheng, Nanning},
+  journal      = {IEEE Transactions on Automation Science and Engineering},
+  volume       = {22},
+  year         = {2025},
+  selected     = {false}
+}
+
+@article{scmmgpt,
+  title        = {Multimodal Language Modeling for High-Accuracy Single Cell Transcriptomics Analysis and Generation},
+  author       = {Shi, Yaorui and Yang, Jiaqi and Li, Sihang and Fang, Junfeng and Wang, Cheng-Xiang and Liu, Zhiyuan and Zhang, Yang},
+  year         = {2025},
+  eprint       = {2503.09427},
+  archivePrefix= {arXiv},
+  primaryClass = {cs.LG},
+  arxiv        = {2503.09427},
+  selected     = {false}
+}
+
+@article{reasoning-enhanced-llm,
   title        = {Reasoning-Enhanced Large Language Models for Molecular Property Prediction},
   author       = {Zhuang, Jiaxi and Shi, Yaorui and Hou, Jue and He, Yunong and Ye, Mingwei and Xu, Mingjun and Su, Yuming and Zhang, Linfeng and Qian, Ying and Ke, Guolin and Cai, Hengxing},
   year         = {2025},
   eprint       = {2510.10248},
   archivePrefix= {arXiv},
   primaryClass = {cs.LG},
-  arxiv        = {2510.10248}
+  arxiv        = {2510.10248},
+  selected     = {false}
 }
 
 % 2024 Publications
 
-@inproceedings{liu2024reactxt,
+@inproceedings{reactxt,
   title        = {ReactXT: Understanding Molecular "Reaction-ship" via Reaction-Contextualized Molecule-Text Pretraining},
   author       = {Liu, Zhiyuan and Shi, Yaorui and Zhang, An and Li, Sihang and Zhang, Enzhi and Wang, Xiang and Kawaguchi, Kenji and Chua, Tat-Seng},
   booktitle    = {Findings of the Association for Computational Linguistics: ACL 2024},
   year         = {2024},
   arxiv        = {2405.14225},
-  selected     = {true}
+  selected     = {false}
 }
 
-@article{shi2024intelligent,
+@article{intelligent-system,
   title        = {Intelligent System for Automated Molecular Patent Infringement Assessment},
   author       = {Shi, Yaorui and Li, Sihang and Zhang, Taiyan and Fang, Xi and Wang, Jiankun and Liu, Zhiyuan and Zhao, Guojiang and Zhu, Zhengdan and Gao, Zhifeng and Zhong, Renxin and Zhang, Linfeng and Ke, Guolin and E, Weinan and Cai, Hengxing and Wang, Xiang},
   year         = {2024},
   eprint       = {2412.07819},
   archivePrefix= {arXiv},
   primaryClass = {cs.CL},
-  arxiv        = {2412.07819}
+  arxiv        = {2412.07819},
+  selected     = {false}
 }
 
 % 2023 Publications
 
-@inproceedings{shi2023relm,
+@inproceedings{relm,
   title        = {ReLM: Leveraging Language Models for Enhanced Chemical Reaction Prediction},
   author       = {Shi, Yaorui and Zhang, An and Zhang, Enzhi and Liu, Zhiyuan and Wang, Xiang},
   booktitle    = {Findings of the Association for Computational Linguistics: EMNLP 2023},
   year         = {2023},
-  selected     = {true}
+  selected     = {false}
 }
 
-@inproceedings{liu2023rethinking,
+@inproceedings{simsgt,
   title        = {Rethinking Tokenizer and Decoder in Masked Graph Modeling for Molecules},
   author       = {Liu, Zhiyuan and Shi, Yaorui and Zhang, An and Zhang, Enzhi and Kawaguchi, Kenji and Wang, Xiang and Chua, Tat-Seng},
   booktitle    = {Advances in Neural Information Processing Systems (NeurIPS)},
-  year         = {2023}
+  year         = {2023},
+  selected     = {false}
 }

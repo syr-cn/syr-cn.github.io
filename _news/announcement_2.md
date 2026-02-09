@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-1 paper accepted to ICLR 2026 🎉🎉🎉 See you in Brazil!
+One paper about <b>agentic memory</b> accepted to ICLR 2026 🎉🎉🎉 See you in Brazil!

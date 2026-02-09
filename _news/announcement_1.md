@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-1 paper accepted to NeurIPS 2025 🎉🎉🎉
+One paper about <b>deep search agent</b> accepted to NeurIPS 2025 🎉🎉🎉
