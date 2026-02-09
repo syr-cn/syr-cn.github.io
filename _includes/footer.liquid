@@ -9,6 +9,7 @@
   {% if site.last_updated %}
     Last updated: {{ 'now' | date: '%B %d, %Y' }}.
   {% endif %}
+  <div class="footer-social mt-2">{% social_links %}</div>
 {% endcapture %}
 
 {% if site.footer_fixed %}
