@@ -391,11 +391,14 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-1-paper-accepted-to-neurips-2025",
-          title: '1 paper accepted to NeurIPS 2025 🎉🎉🎉',
+            },},{id: "news-one-paper-about-deep-search-agent-accepted-to-neurips-2025",
+          title: 'One paper about deep search agent accepted to NeurIPS 2025 🎉🎉🎉',
           description: "",
-          section: "News",},{id: "news-1-paper-accepted-to-iclr-2026-see-you-in-brazil",
-          title: '1 paper accepted to ICLR 2026 🎉🎉🎉 See you in Brazil!',
+          section: "News",},{id: "news-one-paper-about-agentic-memory-accepted-to-iclr-2026-see-you-in-brazil",
+          title: 'One paper about agentic memory accepted to ICLR 2026 🎉🎉🎉 See you in...',
+          description: "",
+          section: "News",},{id: "news-latest-research-paper-memocr-at-meituan-released-on-arxiv-and-huggingface",
+          title: 'Latest research paper MemOCR at Meituan released on arXiv and Huggingface 🤗.',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -453,39 +456,25 @@ ninja.data = [{
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/introduction-to-machine-learning/";
             },},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/example_pdf.pdf", "_blank");
-        },
-      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
+          window.open("mailto:%79%61%6F%72%75%69%73%68%69@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
-        id: 'social-inspire',
-        title: 'Inspire HEP',
+        id: 'social-github',
+        title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://inspirehep.net/authors/1010907", "_blank");
-        },
-      },{
-        id: 'social-rss',
-        title: 'RSS Feed',
-        section: 'Socials',
-        handler: () => {
-          window.open("/feed.xml", "_blank");
+          window.open("https://github.com/syr-cn", "_blank");
         },
       },{
         id: 'social-scholar',
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
+          window.open("https://scholar.google.com/citations?user=EWU3rdIAAAAJ", "_blank");
         },
       },{
         id: 'social-custom_social',
