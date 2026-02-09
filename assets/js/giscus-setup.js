@@ -18,7 +18,7 @@ function determineGiscusTheme() {
 
   let giscusAttributes = {
     src: "https://giscus.app/client.js",
-    "data-repo": "syr-cn/homepage-al-folio",
+    "data-repo": "syr-cn/syr-cn.github.io",
     "data-repo-id": "",
     "data-category": "Comments",
     "data-category-id": "",
