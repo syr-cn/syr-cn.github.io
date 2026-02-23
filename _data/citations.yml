@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-02-16'
+  last_updated: '2026-02-23'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
     citations: 0
@@ -7,10 +7,10 @@ papers:
     year: '2026'
   EWU3rdIAAAAJ:2osOgNQ5qMEC:
     citations: 22
-    title: 'Reactxt: Understanding molecular" reaction-ship" via reaction-contextualized molecule-text pretraining'
+    title: "ReactXT: Understanding molecular \u201Creaction-Ship\u201D via reaction-contextualized molecule-text pretraining"
     year: '2024'
   EWU3rdIAAAAJ:5nxA0vEk-isC:
-    citations: 0
+    citations: 1
     title: LongCat-Flash-Thinking-2601 Technical Report
     year: '2026'
   EWU3rdIAAAAJ:9yKSN-GCB0IC:
@@ -18,27 +18,27 @@ papers:
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
-    citations: 43
+    citations: 45
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2024'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
-    citations: 5
+    citations: 7
     title: 'Look back to reason forward: Revisitable memory for long-context llm agents'
     year: '2025'
   EWU3rdIAAAAJ:WF5omc3nYNoC:
-    citations: 30
+    citations: 31
     title: 'NEXT-MOL: 3d diffusion meets 1d language modeling for 3d molecule generation'
     year: '2025'
   EWU3rdIAAAAJ:_FxGoFyzp5QC:
-    citations: 4
-    title: Dual Graph Attention Networks for Multi-View Visual Manipulation Relationship Detection and Robotic Grasping
+    citations: 5
+    title: Dual graph attention networks for multi-view visual manipulation relationship detection and robotic grasping
     year: '2025'
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 27
+    citations: 32
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:roLk4NBRz8UC:
-    citations: 2
+    citations: 5
     title: Reasoning-enhanced large language models for molecular property prediction
     year: '2025'
   EWU3rdIAAAAJ:u-x6o8ySG0sC:
@@ -46,12 +46,12 @@ papers:
     title: Towards equivariant graph contrastive learning via cross-graph augmentation
     year: '2023'
   EWU3rdIAAAAJ:u5HHmVD_uO8C:
-    citations: 38
+    citations: 37
     title: 'Relm: Leveraging language models for enhanced chemical reaction prediction'
     year: '2023'
   EWU3rdIAAAAJ:ufrVoPGSRksC:
-    citations: 8
-    title: Language-Enhanced Representation Learning for Single-Cell Transcriptomics
+    citations: 9
+    title: Language-enhanced representation learning for single-cell transcriptomics
     year: '2025'
   EWU3rdIAAAAJ:zYLM7Y9cAGgC:
     citations: 9
