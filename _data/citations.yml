@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-02-23'
+  last_updated: '2026-02-25'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
     citations: 0
@@ -18,7 +18,7 @@ papers:
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
-    citations: 45
+    citations: 46
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2024'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
@@ -34,7 +34,7 @@ papers:
     title: Dual graph attention networks for multi-view visual manipulation relationship detection and robotic grasping
     year: '2025'
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 32
+    citations: 33
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:roLk4NBRz8UC:
