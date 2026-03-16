@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-03-13'
+  last_updated: '2026-03-16'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
     citations: 0
@@ -10,8 +10,8 @@ papers:
     title: "ReactXT: Understanding molecular \u201Creaction-Ship\u201D via reaction-contextualized molecule-text pretraining"
     year: '2024'
   EWU3rdIAAAAJ:5nxA0vEk-isC:
-    citations: 3
-    title: LongCat-Flash-Thinking-2601 Technical Report
+    citations: 4
+    title: Longcat-flash-thinking-2601 technical report
     year: '2026'
   EWU3rdIAAAAJ:9yKSN-GCB0IC:
     citations: 65
@@ -34,7 +34,7 @@ papers:
     title: Dual graph attention networks for multi-view visual manipulation relationship detection and robotic grasping
     year: '2025'
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 34
+    citations: 35
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:roLk4NBRz8UC:
