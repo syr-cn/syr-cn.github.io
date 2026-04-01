@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-03-16'
+  last_updated: '2026-04-01'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
     citations: 0
@@ -14,7 +14,7 @@ papers:
     title: Longcat-flash-thinking-2601 technical report
     year: '2026'
   EWU3rdIAAAAJ:9yKSN-GCB0IC:
-    citations: 65
+    citations: 66
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
@@ -22,7 +22,7 @@ papers:
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2024'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
-    citations: 8
+    citations: 9
     title: 'Look back to reason forward: Revisitable memory for long-context llm agents'
     year: '2025'
   EWU3rdIAAAAJ:WF5omc3nYNoC:
@@ -38,7 +38,7 @@ papers:
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:roLk4NBRz8UC:
-    citations: 7
+    citations: 6
     title: Reasoning-enhanced large language models for molecular property prediction
     year: '2025'
   EWU3rdIAAAAJ:u-x6o8ySG0sC:
@@ -46,7 +46,7 @@ papers:
     title: Towards equivariant graph contrastive learning via cross-graph augmentation
     year: '2023'
   EWU3rdIAAAAJ:u5HHmVD_uO8C:
-    citations: 37
+    citations: 39
     title: 'Relm: Leveraging language models for enhanced chemical reaction prediction'
     year: '2023'
   EWU3rdIAAAAJ:ufrVoPGSRksC:
