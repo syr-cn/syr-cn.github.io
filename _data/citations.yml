@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-04-01'
+  last_updated: '2026-04-06'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
     citations: 0
@@ -18,7 +18,7 @@ papers:
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
-    citations: 47
+    citations: 48
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2024'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
