@@ -1,28 +1,28 @@
 metadata:
-  last_updated: '2026-04-06'
+  last_updated: '2026-04-24'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
-    citations: 0
+    citations: 1
     title: 'MemOCR: Layout-Aware Visual Memory for Efficient Long-Horizon Reasoning'
     year: '2026'
   EWU3rdIAAAAJ:2osOgNQ5qMEC:
-    citations: 23
+    citations: 24
     title: "ReactXT: Understanding molecular \u201Creaction-Ship\u201D via reaction-contextualized molecule-text pretraining"
     year: '2024'
   EWU3rdIAAAAJ:5nxA0vEk-isC:
-    citations: 4
+    citations: 5
     title: Longcat-flash-thinking-2601 technical report
     year: '2026'
   EWU3rdIAAAAJ:9yKSN-GCB0IC:
-    citations: 66
+    citations: 70
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
-    citations: 48
+    citations: 49
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2024'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
-    citations: 9
+    citations: 11
     title: 'Look back to reason forward: Revisitable memory for long-context llm agents'
     year: '2025'
   EWU3rdIAAAAJ:WF5omc3nYNoC:
@@ -34,7 +34,7 @@ papers:
     title: Dual graph attention networks for multi-view visual manipulation relationship detection and robotic grasping
     year: '2025'
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 35
+    citations: 37
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:roLk4NBRz8UC:
