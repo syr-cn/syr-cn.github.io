@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-05-01'
+  last_updated: '2026-05-08'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
     citations: 1
@@ -26,7 +26,7 @@ papers:
     title: 'Look back to reason forward: Revisitable memory for long-context llm agents'
     year: '2025'
   EWU3rdIAAAAJ:WF5omc3nYNoC:
-    citations: 31
+    citations: 32
     title: 'NEXT-MOL: 3d diffusion meets 1d language modeling for 3d molecule generation'
     year: '2025'
   EWU3rdIAAAAJ:_FxGoFyzp5QC:
