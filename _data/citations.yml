@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-06-05'
+  last_updated: '2026-06-12'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
     citations: 4
@@ -30,7 +30,7 @@ papers:
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2025'
   EWU3rdIAAAAJ:KlAtU1dfN6UC:
-    citations: 5
+    citations: 7
     title: 'Skill1: Unified evolution of skill-augmented agents via reinforcement learning'
     year: '2026'
   EWU3rdIAAAAJ:M3ejUd6NZC8C:
@@ -42,7 +42,7 @@ papers:
     title: 'When to memorize and when to stop: Gated recurrent memory for long-context reasoning'
     year: '2026'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
-    citations: 15
+    citations: 17
     title: 'Look back to reason forward: Revisitable memory for long-context llm agents'
     year: '2026'
   EWU3rdIAAAAJ:ULOm3_A8WrAC:
@@ -70,11 +70,11 @@ papers:
     title: Language-Enhanced Representation Learning for Single-Cell Transcriptomics
     year: Unknown Year
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 45
+    citations: 47
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:kNdYIx-mwKoC:
-    citations: 6
+    citations: 7
     title: Learning to self-verify makes language models better reasoners
     year: '2026'
   EWU3rdIAAAAJ:roLk4NBRz8UC:
