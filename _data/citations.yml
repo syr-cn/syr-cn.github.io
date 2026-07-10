@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-07-03'
+  last_updated: '2026-07-10'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
-    citations: 5
+    citations: 6
     title: 'MemOCR: Layout-Aware Visual Memory for Efficient Long-Horizon Reasoning'
     year: '2026'
   EWU3rdIAAAAJ:2osOgNQ5qMEC:
@@ -18,7 +18,7 @@ papers:
     title: 'Learning to Act under Noise: Enhancing Agent Robustness via Noisy Environments'
     year: '2026'
   EWU3rdIAAAAJ:5nxA0vEk-isC:
-    citations: 5
+    citations: 6
     title: Longcat-flash-thinking-2601 technical report
     year: '2026'
   EWU3rdIAAAAJ:9yKSN-GCB0IC:
@@ -26,11 +26,11 @@ papers:
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
-    citations: 55
+    citations: 56
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2025'
   EWU3rdIAAAAJ:KlAtU1dfN6UC:
-    citations: 14
+    citations: 17
     title: 'Skill1: Unified evolution of skill-augmented agents via reinforcement learning'
     year: '2026'
   EWU3rdIAAAAJ:M3ejUd6NZC8C:
@@ -42,7 +42,7 @@ papers:
     title: 'When to memorize and when to stop: Gated recurrent memory for long-context reasoning'
     year: '2026'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
-    citations: 17
+    citations: 20
     title: 'Look back to reason forward: Revisitable memory for long-context llm agents'
     year: '2026'
   EWU3rdIAAAAJ:ULOm3_A8WrAC:
@@ -70,7 +70,7 @@ papers:
     title: Language-Enhanced Representation Learning for Single-Cell Transcriptomics
     year: Unknown Year
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 51
+    citations: 52
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:kNdYIx-mwKoC:
@@ -90,7 +90,7 @@ papers:
     title: Towards equivariant graph contrastive learning via cross-graph augmentation
     year: '2023'
   EWU3rdIAAAAJ:u5HHmVD_uO8C:
-    citations: 41
+    citations: 43
     title: 'Relm: Leveraging language models for enhanced chemical reaction prediction'
     year: '2023'
   EWU3rdIAAAAJ:ufrVoPGSRksC:
