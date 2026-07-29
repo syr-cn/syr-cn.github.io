@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-07-15'
+  last_updated: '2026-07-29'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
-    citations: 6
+    citations: 7
     title: 'MemOCR: Layout-Aware Visual Memory for Efficient Long-Horizon Reasoning'
     year: '2026'
   EWU3rdIAAAAJ:2osOgNQ5qMEC:
-    citations: 28
+    citations: 29
     title: "ReactXT: Understanding molecular \u201Creaction-Ship\u201D via reaction-contextualized molecule-text pretraining"
     year: '2024'
   EWU3rdIAAAAJ:3fE2CSJIrl8C:
@@ -22,15 +22,15 @@ papers:
     title: Longcat-flash-thinking-2601 technical report
     year: '2026'
   EWU3rdIAAAAJ:9yKSN-GCB0IC:
-    citations: 76
+    citations: 75
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
-    citations: 57
+    citations: 56
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2025'
   EWU3rdIAAAAJ:KlAtU1dfN6UC:
-    citations: 18
+    citations: 19
     title: 'Skill1: Unified evolution of skill-augmented agents via reinforcement learning'
     year: '2026'
   EWU3rdIAAAAJ:M3ejUd6NZC8C:
@@ -50,7 +50,7 @@ papers:
     title: 'Look Before You Leap: Autonomous Exploration for LLM Agents'
     year: '2026'
   EWU3rdIAAAAJ:WF5omc3nYNoC:
-    citations: 35
+    citations: 39
     title: 'NEXT-MOL: 3d diffusion meets 1d language modeling for 3d molecule generation'
     year: '2025'
   EWU3rdIAAAAJ:YOwf2qJgpHMC:
@@ -62,7 +62,7 @@ papers:
     title: Collaborative Multi-Agent Optimization for Personalized Memory System
     year: '2026'
   EWU3rdIAAAAJ:_FxGoFyzp5QC:
-    citations: 7
+    citations: 8
     title: Dual graph attention networks for multi-view visual manipulation relationship detection and robotic grasping
     year: '2025'
   EWU3rdIAAAAJ:_kc_bZDykSQC:
@@ -70,11 +70,11 @@ papers:
     title: Language-Enhanced Representation Learning for Single-Cell Transcriptomics
     year: Unknown Year
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 53
+    citations: 55
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:kNdYIx-mwKoC:
-    citations: 8
+    citations: 9
     title: Learning to self-verify makes language models better reasoners
     year: '2026'
   EWU3rdIAAAAJ:qxL8FJ1GzNcC:
@@ -82,7 +82,7 @@ papers:
     title: 'Escaping the Self-Confirmation Trap: An Execute-Distill-Verify Paradigm for Agentic Experience Learning'
     year: '2026'
   EWU3rdIAAAAJ:roLk4NBRz8UC:
-    citations: 7
+    citations: 8
     title: Reasoning-enhanced large language models for molecular property prediction
     year: '2025'
   EWU3rdIAAAAJ:u-x6o8ySG0sC:
