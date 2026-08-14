@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-07-29'
+  last_updated: '2026-08-14'
 papers:
   EWU3rdIAAAAJ:0EnyYjriUFMC:
-    citations: 7
+    citations: 8
     title: 'MemOCR: Layout-Aware Visual Memory for Efficient Long-Horizon Reasoning'
     year: '2026'
   EWU3rdIAAAAJ:2osOgNQ5qMEC:
@@ -14,23 +14,23 @@ papers:
     title: Joint Optimization of Multi-agent Memory System
     year: '2026'
   EWU3rdIAAAAJ:4TOpqqG69KYC:
-    citations: 0
+    citations: 1
     title: 'Learning to Act under Noise: Enhancing Agent Robustness via Noisy Environments'
     year: '2026'
   EWU3rdIAAAAJ:5nxA0vEk-isC:
-    citations: 5
+    citations: 21
     title: Longcat-flash-thinking-2601 technical report
     year: '2026'
   EWU3rdIAAAAJ:9yKSN-GCB0IC:
-    citations: 75
+    citations: 76
     title: Rethinking tokenizer and decoder in masked graph modeling for molecules
     year: '2023'
   EWU3rdIAAAAJ:IjCSPb-OGe4C:
-    citations: 56
+    citations: 59
     title: 'Scilitllm: How to adapt llms for scientific literature understanding'
     year: '2025'
   EWU3rdIAAAAJ:KlAtU1dfN6UC:
-    citations: 19
+    citations: 26
     title: 'Skill1: Unified evolution of skill-augmented agents via reinforcement learning'
     year: '2026'
   EWU3rdIAAAAJ:M3ejUd6NZC8C:
@@ -42,15 +42,15 @@ papers:
     title: 'When to memorize and when to stop: Gated recurrent memory for long-context reasoning'
     year: '2026'
   EWU3rdIAAAAJ:Se3iqnhoufwC:
-    citations: 20
+    citations: 21
     title: 'Look back to reason forward: Revisitable memory for long-context llm agents'
     year: '2026'
   EWU3rdIAAAAJ:ULOm3_A8WrAC:
-    citations: 0
+    citations: 2
     title: 'Look Before You Leap: Autonomous Exploration for LLM Agents'
     year: '2026'
   EWU3rdIAAAAJ:WF5omc3nYNoC:
-    citations: 39
+    citations: 42
     title: 'NEXT-MOL: 3d diffusion meets 1d language modeling for 3d molecule generation'
     year: '2025'
   EWU3rdIAAAAJ:YOwf2qJgpHMC:
@@ -62,7 +62,7 @@ papers:
     title: Collaborative Multi-Agent Optimization for Personalized Memory System
     year: '2026'
   EWU3rdIAAAAJ:_FxGoFyzp5QC:
-    citations: 8
+    citations: 10
     title: Dual graph attention networks for multi-view visual manipulation relationship detection and robotic grasping
     year: '2025'
   EWU3rdIAAAAJ:_kc_bZDykSQC:
@@ -70,11 +70,11 @@ papers:
     title: Language-Enhanced Representation Learning for Single-Cell Transcriptomics
     year: Unknown Year
   EWU3rdIAAAAJ:eQOLeE2rZwMC:
-    citations: 55
+    citations: 59
     title: 'Search and Refine During Think: Facilitating Knowledge Refinement for Improved Retrieval-Augmented Reasoning'
     year: '2025'
   EWU3rdIAAAAJ:kNdYIx-mwKoC:
-    citations: 9
+    citations: 12
     title: Learning to self-verify makes language models better reasoners
     year: '2026'
   EWU3rdIAAAAJ:qxL8FJ1GzNcC:
@@ -90,7 +90,7 @@ papers:
     title: Towards equivariant graph contrastive learning via cross-graph augmentation
     year: '2023'
   EWU3rdIAAAAJ:u5HHmVD_uO8C:
-    citations: 43
+    citations: 41
     title: 'Relm: Leveraging language models for enhanced chemical reaction prediction'
     year: '2023'
   EWU3rdIAAAAJ:ufrVoPGSRksC:
