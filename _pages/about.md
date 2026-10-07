@@ -10,9 +10,16 @@ redirect_from:
 Hi! I'm 史曜睿, a 3rd-year PhD student at the USTC, supervised by Professor [An Zhang](https://anzhang314.github.io/) [Xiang Wang](https://xiangwang1223.github.io/). In 2023, I've been visiting the [Next++ Research Centre](https://www.nextcenter.org/) as a research intern supervised by [An Zhang](https://anzhang314.github.io/) and Prof. [Chua Tas Seng](https://www.comp.nus.edu.sg/cs/people/chuats/). My research interests include large reasoning models, LLM agents, and AI for Science.
 <!-- Currently, I am doing an internship at [DPTechnology](https://www.dp.tech/en), focusing on developing LLMs for chemistry and biology. -->
 
+News
+======
+
+- **2026.09**: Our new preprint [PluginRSI](https://arxiv.org/abs/2609.32423) on recursive improvement of agent harnesses with reusable plugins is now on arXiv!
+
 Selected Publications
 ======
 
+- **PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins.** Preprint. \[[Arxiv](https://arxiv.org/abs/2609.32423)\] \[[HF Paper](https://huggingface.co/papers/2609.32423)\]
+  <p style="margin-left: 8px;"><b>Yaorui Shi</b>, Yuchun Miao, Yuxin Chen, Jiayuan Zhang, Yueqing Sun, Xierui Song, Xiang Wang, An Zhang</p>
 
 - **Search and Refine During Think: Autonomous Retrieval‑Augmented Reasoning of LLMs.** Under Review of *NeurIPS 2025*.
   <p style="margin-left: 8px;"><b>Yaorui Shi*</b>, Sihang Li*, Chang Wu, Zhiyuan Liu, Junfeng Fang, Hengxing Cai, An Zhang, Xiang Wang</p>
